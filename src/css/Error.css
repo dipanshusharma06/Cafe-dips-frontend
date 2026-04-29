@@ -1,0 +1,49 @@
+/* Full page center */
+.error-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f2f2f2;
+}
+
+/* Card styling */
+.error-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 360px;
+}
+
+/* Title */
+.error-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #e74c3c; /* red accent */
+  margin-bottom: 1rem;
+}
+
+/* Message */
+.error-message {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* Button */
+.error-button {
+  padding: 0.75rem 1.5rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.error-button:hover {
+  background: #0056b3;
+}
